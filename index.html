@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookNest</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Londrina+Shadow&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="navbar">
+        <h1>BookNest</h1>
+        <h3>A cozy home for your books</h3>
+    </div>
+
+    <div class="container">
+        <div class="boxcontainer">
+            <h2>The Kite Runner</h2>
+            <h3>Khaled Hossenie</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus tenetur voluptatem atque quae accusamus fugiat fuga, nemo dolorum rerum quis quas, aliquam a enim voluptatum similique eaque commodi, quam quo!</p>
+            <button onclick="deletebook(event)">Delete</button>
+        </div>
+    </div>
+
+    <div class="popupoverlay"></div>
+    <div class="popupbox">
+        <h1>ADD BOOK</h1>
+        <form>
+            <input type="text" placeholder="Enter Title" id="title">
+            <input type="text" placeholder="Enter Author Name" id="author">
+            <textarea id="description" placeholder="Short Description"></textarea>
+            <button id="add-book">Add</button>
+            <button id="cancel">Cancel</button>
+
+        </form>
+    </div>
+
+    <button class="add-button" id="add-popup">+</button>
+</body>
+<script src="script.js"></script>
+</html>
